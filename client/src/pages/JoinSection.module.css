@@ -1,0 +1,180 @@
+/* Material Design Join Section Styles */
+
+/* Main Container */
+.container {
+  min-height: calc(100vh - 64px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--md-spacing-xl);
+}
+
+/* Card */
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--md-radius-xl);
+  padding: var(--md-spacing-2xl);
+  width: 100%;
+  max-width: 420px;
+  text-align: center;
+  box-shadow: var(--md-shadow-2);
+}
+
+/* Icon Wrapper */
+.iconWrapper {
+  width: 64px;
+  height: 64px;
+  background: var(--md-primary-container);
+  border-radius: var(--md-radius-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto var(--md-spacing-xl);
+}
+
+.iconWrapper svg {
+  font-size: 1.5rem;
+  color: var(--md-primary);
+}
+
+/* Header */
+.card h2 {
+  font-size: var(--md-font-headline-medium);
+  font-weight: var(--font-weight-semibold);
+  color: var(--text);
+  margin-bottom: var(--md-spacing-xs);
+}
+
+.subtitle {
+  color: var(--text-secondary);
+  margin-bottom: var(--md-spacing-xl);
+}
+
+/* Form */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--md-spacing-xl);
+}
+
+/* Code Input */
+.codeInput {
+  font-family: 'SF Mono', 'Fira Code', 'Cascadia Code', monospace;
+  font-size: 1.25rem;
+  letter-spacing: 3px;
+  text-align: center;
+  padding: var(--md-spacing-lg) var(--md-spacing-xl);
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--md-radius-lg);
+  color: var(--text);
+  outline: none;
+  transition: all var(--md-duration-medium) var(--md-easing-standard);
+}
+
+.codeInput:focus {
+  border-color: var(--md-primary);
+  box-shadow: 0 0 0 2px rgba(var(--md-primary-rgb), 0.2), 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.codeInput::placeholder {
+  font-family: 'SF Mono', 'Fira Code', 'Cascadia Code', monospace;
+  letter-spacing: 1px;
+  font-size: 1rem;
+  color: var(--text-muted);
+}
+
+/* Error */
+.error {
+  background: var(--md-error-container);
+  color: var(--md-error);
+  border: 1px solid var(--md-error);
+  padding: var(--md-spacing-md) var(--md-spacing-lg);
+  border-radius: var(--md-radius-md);
+  font-size: var(--md-font-body-medium);
+  font-weight: var(--font-weight-medium);
+}
+
+/* Join Button */
+.joinBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--md-spacing-sm);
+  padding: var(--md-spacing-lg) var(--md-spacing-xl);
+  background: var(--md-primary);
+  color: var(--md-on-primary);
+  border: none;
+  border-radius: var(--md-radius-md);
+  font-size: var(--md-font-label-large);
+  font-weight: var(--font-weight-medium);
+  cursor: pointer;
+  transition: all var(--md-duration-medium) var(--md-easing-standard);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.joinBtn:hover:not(:disabled) {
+  background: var(--md-primary-dark);
+  transform: translateY(-2px);
+  box-shadow: var(--md-shadow-2);
+}
+
+.joinBtn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: var(--md-shadow-1);
+}
+
+/* Success State */
+.success {
+  padding: var(--md-spacing-2xl) 0;
+}
+
+.successIcon {
+  width: 60px;
+  height: 60px;
+  background: var(--md-success);
+  border-radius: var(--md-radius-full);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto var(--md-spacing-lg);
+  font-size: 1.5rem;
+  color: var(--md-on-success);
+}
+
+.success h3 {
+  font-size: var(--md-font-title-large);
+  font-weight: var(--font-weight-semibold);
+  color: var(--md-success);
+  margin-bottom: var(--md-spacing-xs);
+}
+
+.success p {
+  font-size: var(--md-font-body-large);
+  color: var(--text-secondary);
+}
+
+/* Hint */
+.hint {
+  margin-top: var(--md-spacing-xl);
+  padding-top: var(--md-spacing-lg);
+  border-top: 1px solid var(--border);
+}
+
+.hint p {
+  font-size: var(--md-font-body-medium);
+  color: var(--text-muted);
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+  .card { padding: var(--md-spacing-xl); }
+  
+  .iconWrapper {
+    margin: 0 auto var(--md-spacing-lg);
+  }
+}

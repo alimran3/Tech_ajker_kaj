@@ -1,0 +1,15 @@
+/* Material Design Mentor Card */
+
+.avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  border: 2px solid var(--md-primary);
+  background: var(--md-primary-container);
+}
+
+.rating {
+  display: flex;
+  align-items: center;
+  gap: var(--md-spacing-xs);
+}

@@ -1,0 +1,73 @@
+/* Material Design Linear Progress Indicator */
+
+.linear-progress {
+  width: 100%;
+  height: 4px;
+  background: rgba(0, 0, 0, 0.04);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.linear-progress-bar {
+  height: 100%;
+  background: var(--md-primary);
+  width: 0%;
+  animation: linear-progress 3s infinite ease-in-out;
+}
+
+@keyframes linear-progress {
+  0% { width: 0%; }
+  50% { width: 100%; }
+  100% { width: 0%; }
+}
+
+/* Material Design Circular Progress Indicator */
+.circular-progress {
+  position: relative;
+  margin: auto;
+}
+
+.circular-progress svg {
+  transform: rotate(-90deg);
+}
+
+.circular-progress circle {
+  stroke: rgba(0, 0, 0, 0.08);
+  stroke-width: 4;
+  fill: transparent;
+}
+
+.circular-progress path {
+  stroke: var(--md-primary);
+  stroke-width: 4;
+  fill: transparent;
+  stroke-linecap: round;
+  animation: circular-progress 1.5s ease-in-out forwards;
+}
+
+@keyframes circular-progress {
+  0% { stroke-dashoffset: 251; }
+  100% { stroke-dashoffset: 0; }
+}
+
+/* Material Design Spinner */
+.spinner {
+  position: relative;
+  margin: auto;
+}
+
+.spinner::before {
+  content: '';
+  display: block;
+  width: 40px;
+  height: 40px;
+  border: 3px solid rgba(0, 0, 0, 0.1);
+  border-top-color: var(--md-primary);
+  border-radius: 50%;
+  animation: spinner-rotate 1s linear infinite;
+}
+
+@keyframes spinner-rotate {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}

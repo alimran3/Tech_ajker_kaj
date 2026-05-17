@@ -1,0 +1,292 @@
+/* Material Design Teacher Profile Styles */
+
+/* Main Container */
+.profile {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: var(--md-spacing-xl);
+}
+
+/* Hero Card - Material Design Card with elevation */
+.heroCard {
+  background: var(--bg-card);
+  border-radius: var(--md-radius-lg);
+  padding: var(--md-spacing-2xl);
+  margin-bottom: var(--md-spacing-xl);
+  box-shadow: var(--md-shadow-2);
+  transition: box-shadow var(--md-duration-medium) var(--md-easing-standard), transform var(--md-duration-medium) var(--md-easing-standard);
+}
+
+.heroCard:hover {
+  box-shadow: var(--md-shadow-3);
+  transform: translateY(-2px);
+}
+
+.heroContent {
+  display: flex;
+  align-items: center;
+  gap: var(--md-spacing-xl);
+  flex-wrap: wrap;
+}
+
+.avatarSection {
+  position: relative;
+}
+
+.avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: var(--md-radius-full);
+  background: var(--md-primary-container);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.5rem;
+  font-weight: var(--font-weight-bold);
+  color: var(--md-primary);
+  overflow: hidden;
+  border: 2px solid var(--md-primary-container);
+}
+
+.avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.verifiedBadge {
+  position: absolute;
+  bottom: -8px;
+  right: -8px;
+  width: 32px;
+  height: 32px;
+  background: var(--md-success);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--md-on-success);
+  font-size: 14px;
+  border: 2px solid var(--bg-card);
+  box-shadow: var(--md-shadow-1);
+}
+
+.heroInfo {
+  flex: 1;
+  min-width: 200px;
+}
+
+.heroName {
+  font-size: var(--md-font-headline-medium);
+  font-weight: var(--font-weight-semibold);
+  color: var(--text);
+  margin: 0 0 var(--md-spacing-xs);
+  letter-spacing: -0.01em;
+}
+
+.heroMeta {
+  display: flex;
+  align-items: center;
+  gap: var(--md-spacing-sm);
+  margin-bottom: var(--md-spacing-md);
+  flex-wrap: wrap;
+}
+
+.roleTag {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--md-spacing-xs);
+  padding: var(--md-spacing-xs) var(--md-spacing-md);
+  border-radius: var(--md-radius-full);
+  font-size: var(--md-font-label-medium);
+  font-weight: var(--font-weight-medium);
+  text-transform: capitalize;
+  background: var(--md-primary-container);
+  color: var(--md-primary);
+}
+
+.designation {
+  color: var(--text-secondary);
+  font-size: var(--md-font-body-medium);
+}
+
+.heroDept {
+  color: var(--text-muted);
+  font-size: var(--md-font-body-medium);
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: var(--md-spacing-xs);
+}
+
+/* Bio Card */
+.bioCard {
+  background: var(--md-primary-container);
+  border-radius: var(--md-radius-lg);
+  padding: var(--md-spacing-lg);
+  margin-bottom: var(--md-spacing-xl);
+  border-left: 4px solid var(--md-primary);
+}
+
+.bioCard p {
+  color: var(--text-secondary);
+  font-size: var(--md-font-body-large);
+  font-style: italic;
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* Main Content Card */
+.mainContent {
+  background: var(--bg-card);
+  border-radius: var(--md-radius-lg);
+  padding: var(--md-spacing-2xl);
+  box-shadow: var(--md-shadow-1);
+}
+
+/* Info Section */
+.infoSection {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--md-radius-lg);
+  padding: var(--md-spacing-xl);
+  margin-bottom: var(--md-spacing-xl);
+  box-shadow: var(--md-shadow-1);
+}
+
+.infoSection h3 {
+  display: flex;
+  align-items: center;
+  gap: var(--md-spacing-sm);
+  font-size: var(--md-font-title-large);
+  font-weight: var(--font-weight-semibold);
+  margin-bottom: var(--md-spacing-lg);
+  color: var(--text);
+}
+
+.infoGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: var(--md-spacing-lg);
+}
+
+.infoItem {
+  display: flex;
+  flex-direction: column;
+  gap: var(--md-spacing-xs);
+}
+
+.infoLabel {
+  font-size: var(--md-font-label-medium);
+  color: var(--text-muted);
+  font-weight: var(--font-weight-medium);
+  display: flex;
+  align-items: center;
+  gap: var(--md-spacing-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.infoValue {
+  font-size: var(--md-font-body-large);
+  color: var(--text);
+  font-weight: var(--font-weight-regular);
+}
+
+.tagList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--md-spacing-xs);
+}
+
+.tag {
+  padding: var(--md-spacing-xs) var(--md-spacing-md);
+  background: var(--md-secondary-container);
+  border: 1px solid rgba(120, 144, 156, 0.2);
+  border-radius: var(--md-radius-full);
+  font-size: var(--md-font-label-medium);
+  color: var(--md-secondary);
+  font-weight: var(--font-weight-medium);
+}
+
+/* Availability Grid */
+.availabilityGrid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: var(--md-spacing-sm);
+}
+
+.availDay {
+  text-align: center;
+  padding: var(--md-spacing-md) var(--md-spacing-sm);
+  background: var(--bg-tertiary);
+  border-radius: var(--md-radius-md);
+}
+
+.availDayLabel {
+  display: block;
+  font-size: var(--md-font-label-small);
+  font-weight: var(--font-weight-semibold);
+  color: var(--text-secondary);
+  margin-bottom: var(--md-spacing-xs);
+  text-transform: uppercase;
+}
+
+.availSlots {
+  display: flex;
+  flex-direction: column;
+  gap: var(--md-spacing-xxs);
+}
+
+.availSlot {
+  font-size: var(--md-font-caption);
+  padding: var(--md-spacing-xxs) var(--md-spacing-xs);
+  background: var(--md-primary-container);
+  border-radius: var(--md-radius-xs);
+  color: var(--md-primary);
+  font-weight: var(--font-weight-medium);
+  font-family: 'SF Mono', 'Fira Code', 'Cascadia Code', monospace;
+}
+
+.availNone {
+  color: var(--text-muted);
+  font-size: var(--md-font-caption);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .heroContent {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .avatar {
+    width: 96px;
+    height: 96px;
+    font-size: 2rem;
+  }
+  
+  .availabilityGrid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  
+  .infoGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .heroContent {
+    gap: var(--md-spacing-lg);
+  }
+  
+  .avatar {
+    width: 80px;
+    height: 80px;
+    font-size: 1.5rem;
+  }
+  
+  .availabilityGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

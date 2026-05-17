@@ -1,0 +1,104 @@
+.page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: var(--md-spacing-xl);
+  background: var(--bg-primary);
+}
+
+.card {
+  width: 100%;
+  max-width: 400px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--md-shape-medium);
+  padding: var(--md-spacing-3xl);
+  text-align: center;
+  box-shadow: var(--md-elevation-2);
+}
+
+.input {
+  width: 100%;
+  padding: 12px 16px;
+  background: var(--bg-primary);
+  border: 1px solid var(--border);
+  border-radius: var(--md-shape-extra-small);
+  color: var(--text);
+  font-size: var(--md-font-body-medium);
+  margin-bottom: var(--md-spacing-lg);
+  transition: all var(--md-duration-medium) var(--md-easing-standard);
+  outline: none;
+}
+
+.card h1 {
+  font-size: var(--md-font-headline-small);
+  font-weight: 400;
+  margin-bottom: var(--md-spacing-xs);
+  color: var(--text);
+}
+
+.card p {
+  color: var(--text-secondary);
+  margin-bottom: var(--md-spacing-2xl);
+  font-size: var(--md-font-body-medium);
+}
+
+.input {
+  width: 100%;
+  padding: 12px 16px;
+  background: var(--bg-primary);
+  border: 1px solid var(--border);
+  border-radius: var(--md-radius-xs);
+  color: var(--text);
+  font-size: var(--md-font-body-medium);
+  margin-bottom: var(--md-spacing-lg);
+  transition: all var(--md-duration-medium) var(--md-easing-standard);
+  outline: none;
+}
+
+.input:focus {
+  border-color: var(--md-primary);
+  box-shadow: 0 0 0 2px rgba(26, 115, 232, 0.15);
+}
+
+.input::placeholder {
+  color: var(--text-muted);
+}
+
+.error {
+  color: var(--md-error);
+  font-size: 0.75rem;
+  margin-top: var(--md-spacing-md);
+  padding: var(--md-spacing-md) var(--md-spacing-lg);
+  background: var(--md-error-container);
+  border-radius: var(--md-radius-xs);
+  text-align: left;
+}
+
+.footer {
+  margin-top: var(--md-spacing-2xl);
+  color: var(--text-secondary);
+  font-size: var(--md-font-body-medium);
+}
+
+.footer a {
+  color: var(--md-primary);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  color: var(--md-primary-dark);
+  text-decoration: underline;
+}
+
+@media (max-width: 640px) {
+  .card {
+    padding: var(--md-spacing-2xl);
+  }
+
+  .page {
+    padding: var(--md-spacing-lg);
+  }
+}

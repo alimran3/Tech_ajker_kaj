@@ -1,0 +1,58 @@
+/* Material Design Mood Check */
+
+.moodRow {
+  display: flex;
+  gap: var(--md-spacing-md);
+  justify-content: center;
+  margin-top: var(--md-spacing-md);
+  flex-wrap: wrap;
+}
+
+.moodBtn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: var(--md-spacing-md) var(--md-spacing-lg);
+  background: var(--md-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--md-radius-md);
+  cursor: pointer;
+  transition: all var(--md-duration-medium) var(--md-easing-standard);
+  font-weight: var(--font-weight-medium);
+}
+
+[data-theme="dark"] .moodBtn {
+  background: var(--md-surface-dark);
+}
+
+.moodBtn:hover {
+  background: rgba(var(--md-primary-rgb), 0.04);
+  border-color: var(--md-primary);
+}
+
+.moodBtn:focus {
+  outline: 2px solid var(--md-primary);
+  outline-offset: 2px;
+}
+
+.emoji {
+  font-size: 2rem;
+  margin-bottom: 4px;
+  line-height: 1;
+}
+
+.moodBtn small {
+  color: var(--text-muted);
+  font-size: 0.875rem;
+  font-weight: var(--font-weight-regular);
+}
+
+.moodBtn.selected {
+  background: rgba(var(--md-primary-rgb), 0.08);
+  border-color: var(--md-primary);
+  color: var(--md-primary);
+}
+
+.moodBtn.selected small {
+  color: var(--md-primary);
+}

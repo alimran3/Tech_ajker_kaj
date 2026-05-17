@@ -1,0 +1,141 @@
+/* Material Design Routine */
+
+.container {
+  padding: var(--md-spacing-lg);
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.header {
+  margin-bottom: var(--md-spacing-xl);
+}
+
+.header h1 {
+  display: flex;
+  align-items: center;
+  gap: var(--md-spacing-md);
+  margin-bottom: var(--md-spacing-sm);
+  font-size: 1.5rem;
+  font-weight: var(--font-weight-bold);
+}
+
+.header p {
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+  margin: 0;
+}
+
+.routineGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: var(--md-spacing-lg);
+  overflow-x: auto;
+}
+
+.dayColumn {
+  background: var(--md-surface);
+  border-radius: var(--md-radius-md);
+  padding: var(--md-spacing-md);
+  min-height: 400px;
+  border: 1px solid var(--border);
+  box-shadow: var(--md-shadow-1);
+}
+
+[data-theme="dark"] .dayColumn {
+  background: var(--md-surface-dark);
+}
+
+.dayTitle {
+  text-align: center;
+  margin-bottom: var(--md-spacing-lg);
+  font-size: 1.125rem;
+  font-weight: var(--font-weight-semibold);
+  color: var(--text);
+  padding-bottom: var(--md-spacing-sm);
+  border-bottom: 1px solid var(--border);
+}
+
+.slots {
+  display: flex;
+  flex-direction: column;
+  gap: var(--md-spacing-md);
+}
+
+.routineCard {
+  background: var(--md-surface);
+  padding: var(--md-spacing-md);
+  border-radius: var(--md-radius-md);
+  border-left: 4px solid var(--md-primary);
+  transition: all var(--md-duration-medium) var(--md-easing-standard);
+  box-shadow: var(--md-shadow-1);
+}
+
+[data-theme="dark"] .routineCard {
+  background: var(--md-surface-dark);
+}
+
+.routineCard:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--md-shadow-2);
+}
+
+.cardTop {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: var(--md-spacing-md);
+}
+
+.cardTop strong {
+  font-size: 0.875rem;
+  font-weight: var(--font-weight-semibold);
+  color: var(--text);
+}
+
+.cardTop span {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.cardDetail {
+  display: flex;
+  align-items: center;
+  gap: var(--md-spacing-sm);
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  margin-top: var(--md-spacing-xs);
+}
+
+.emptySlot {
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 0.875rem;
+  margin-top: var(--md-spacing-xl);
+  font-style: italic;
+  opacity: 0.6;
+}
+
+.infoBox {
+  margin-top: var(--md-spacing-3xl);
+  padding: var(--md-spacing-md);
+  background: var(--md-primary-container);
+  border-radius: var(--md-radius-md);
+  display: flex;
+  align-items: center;
+  gap: var(--md-spacing-md);
+  color: var(--md-primary);
+}
+
+.infoBox p {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--md-primary);
+}
+
+@media (max-width: 768px) {
+  .routineGrid {
+    grid-template-columns: 1fr;
+  }
+  .dayColumn {
+    min-height: auto;
+  }
+}

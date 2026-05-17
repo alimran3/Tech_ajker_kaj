@@ -1,0 +1,147 @@
+/* Material Design Teacher Upload Styles */
+
+.container {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: var(--md-spacing-xl);
+}
+
+.container h2 {
+  font-size: var(--md-font-headline-medium);
+  font-weight: var(--font-weight-semibold);
+  color: var(--text);
+  margin-bottom: var(--md-spacing-xl);
+}
+
+.tabs {
+  display: flex;
+  gap: var(--md-spacing-sm);
+  margin-bottom: var(--md-spacing-xl);
+}
+
+.tab {
+  flex: 1;
+  padding: var(--md-spacing-md) var(--md-spacing-lg);
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--md-radius-md);
+  color: var(--text-secondary);
+  font-size: var(--md-font-body-medium);
+  font-family: inherit;
+  font-weight: var(--font-weight-medium);
+  cursor: pointer;
+  transition: all var(--md-duration-medium) var(--md-easing-standard);
+  text-align: center;
+}
+
+.tab:hover:not(.activeTab) {
+  border-color: var(--md-primary);
+  color: var(--md-primary);
+  background: var(--md-primary-container);
+}
+
+.activeTab {
+  background: var(--md-primary);
+  color: var(--md-on-primary);
+  border-color: var(--md-primary);
+}
+
+.select {
+  width: 100%;
+  padding: var(--md-spacing-md) var(--md-spacing-lg);
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--md-radius-md);
+  color: var(--text);
+  font-size: var(--md-font-body-medium);
+  font-family: inherit;
+  margin-bottom: var(--md-spacing-lg);
+  cursor: pointer;
+  transition: border-color var(--md-duration-medium) var(--md-easing-standard);
+}
+
+.select:focus {
+  outline: none;
+  border-color: var(--md-primary);
+  box-shadow: 0 0 0 2px rgba(var(--md-primary-rgb), 0.2);
+}
+
+.input, .textarea {
+  width: 100%;
+  padding: var(--md-spacing-md) var(--md-spacing-lg);
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--md-radius-md);
+  color: var(--text);
+  font-size: var(--md-font-body-medium);
+  font-family: inherit;
+  margin-bottom: var(--md-spacing-md);
+  transition: border-color var(--md-duration-medium) var(--md-easing-standard);
+}
+
+.input:focus, .textarea:focus {
+  outline: none;
+  border-color: var(--md-primary);
+  box-shadow: 0 0 0 2px rgba(var(--md-primary-rgb), 0.2);
+}
+
+.input::placeholder, .textarea::placeholder {
+  color: var(--text-muted);
+}
+
+.textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 24px;
+  min-width: 140px;
+  min-height: 44px;
+  background: var(--md-primary);
+  color: white;
+  border: none;
+  border-radius: var(--md-shape-large);
+  font-size: var(--md-font-label-large);
+  font-weight: 500;
+  font-family: inherit;
+  cursor: pointer;
+  box-shadow: var(--md-elevation-1);
+  transition: all var(--md-duration-medium) var(--md-easing-standard);
+}
+
+.button:hover {
+  background: var(--md-primary-dark);
+  box-shadow: var(--md-elevation-2);
+  transform: translateY(-1px);
+}
+
+.button:disabled {
+  opacity: 0.38;
+  cursor: default;
+  transform: none;
+  box-shadow: none;
+}
+
+.buttonSecondary {
+  composes: button;
+  background: var(--bg-secondary);
+  color: var(--text);
+  border: 1px solid var(--border);
+  box-shadow: none;
+}
+
+.buttonSecondary:hover {
+  background: var(--bg-tertiary);
+  border-color: var(--border-hover);
+  box-shadow: none;
+}
+
+@media (max-width: 640px) {
+  .container { padding: var(--md-spacing-lg); }
+  .tabs { flex-direction: column; }
+}

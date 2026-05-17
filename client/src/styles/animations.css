@@ -1,0 +1,167 @@
+/* Google Material Design 3 Motion System */
+
+/* Fade */
+@keyframes md-fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes md-fade-out {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
+
+/* Scale */
+@keyframes md-scale-in {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes md-scale-out {
+  from { opacity: 1; transform: scale(1); }
+  to { opacity: 0; transform: scale(0.95); }
+}
+
+/* Slide */
+@keyframes md-slide-up {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes md-slide-down {
+  from { opacity: 0; transform: translateY(-16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes md-slide-left {
+  from { opacity: 0; transform: translateX(16px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes md-slide-right {
+  from { opacity: 0; transform: translateX(-16px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+/* Elevation change */
+@keyframes md-elevate {
+  0% { box-shadow: var(--md-shadow-1); }
+  100% { box-shadow: var(--md-shadow-3); }
+}
+
+/* Ripple effect for buttons */
+@keyframes md-ripple {
+  0% { opacity: 0.3; transform: scale(0); }
+  100% { opacity: 0; transform: scale(4); }
+}
+
+/* Staggered list entrance */
+@keyframes md-stagger-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Skeleton pulse */
+@keyframes md-skeleton-pulse {
+  0% { opacity: 0.6; }
+  50% { opacity: 1; }
+  100% { opacity: 0.6; }
+}
+
+/* Spinner rotation */
+@keyframes md-spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Animation Classes */
+.md-fade-in {
+  animation: md-fade-in var(--md-duration-long) var(--md-easing-standard);
+}
+
+.md-scale-in {
+  animation: md-scale-in var(--md-duration-long) var(--md-easing-emphasized-decelerate);
+}
+
+.md-slide-up {
+  animation: md-slide-up var(--md-duration-long) var(--md-easing-emphasized-decelerate);
+}
+
+.md-slide-down {
+  animation: md-slide-down var(--md-duration-long) var(--md-easing-emphasized-decelerate);
+}
+
+.md-slide-left {
+  animation: md-slide-left var(--md-duration-long) var(--md-easing-emphasized-decelerate);
+}
+
+.md-slide-right {
+  animation: md-slide-right var(--md-duration-long) var(--md-easing-emphasized-decelerate);
+}
+
+.md-elevate {
+  animation: md-elevate var(--md-duration-medium) var(--md-easing-standard);
+}
+
+.md-spin {
+  animation: md-spin 0.8s linear infinite;
+}
+
+/* Staggered entrance for lists */
+.md-stagger > * {
+  opacity: 0;
+  animation: md-stagger-in var(--md-duration-long) var(--md-easing-emphasized-decelerate) forwards;
+}
+
+.md-stagger > *:nth-child(1) { animation-delay: 0ms; }
+.md-stagger > *:nth-child(2) { animation-delay: 50ms; }
+.md-stagger > *:nth-child(3) { animation-delay: 100ms; }
+.md-stagger > *:nth-child(4) { animation-delay: 150ms; }
+.md-stagger > *:nth-child(5) { animation-delay: 200ms; }
+.md-stagger > *:nth-child(6) { animation-delay: 250ms; }
+.md-stagger > *:nth-child(7) { animation-delay: 300ms; }
+.md-stagger > *:nth-child(8) { animation-delay: 350ms; }
+
+/* Hover states */
+.md-hover-lift:hover {
+  transform: translateY(-2px);
+}
+
+.md-hover-shadow:hover {
+  box-shadow: var(--md-shadow-2);
+}
+
+.md-hover-opacity:hover {
+  opacity: 0.8;
+}
+
+/* Transition classes */
+.md-transition-all {
+  transition: all var(--md-duration-medium) var(--md-easing-standard);
+}
+
+.md-transition-colors {
+  transition: color var(--md-duration-medium) var(--md-easing-standard), background-color var(--md-duration-medium) var(--md-easing-standard), border-color var(--md-duration-medium) var(--md-easing-standard);
+}
+
+.md-transition-shadow {
+  transition: box-shadow var(--md-duration-medium) var(--md-easing-standard);
+}
+
+.md-transition-transform {
+  transition: transform var(--md-duration-medium) var(--md-easing-standard);
+}
+
+/* Focus ring */
+.md-focus-ring:focus-visible {
+  outline: 2px solid var(--md-primary);
+  outline-offset: 2px;
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .md-stagger > * {
+    animation: none;
+    opacity: 1;
+  }
+}
